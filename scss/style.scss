@@ -1,0 +1,19 @@
+@import 'variable';
+@import 'header';
+@import 'sidebar';
+@import 'main';
+@import 'footer';
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+      "header header"
+      "sidebar main"
+      "footer footer";
+    gap: $gap;
+    height: 100vh;
+  }
+  
+  

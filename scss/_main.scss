@@ -1,0 +1,14 @@
+.main {
+    display: flex;          // Flex para los artículos
+    flex-direction: column; // Vertical por defecto
+    gap: $gap;
+    grid-area: main;
+  
+    article {
+      background: $main-bg;
+      padding: 1rem;
+      color: white;
+      border-radius: 5px;
+    }
+  }
+  
